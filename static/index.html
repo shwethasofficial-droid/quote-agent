@@ -105,7 +105,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const inr=n=>n==null?'-':'₹'+Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
 const cr=n=>n==null?'-':Math.abs(n)<1e7?'₹'+(n/1e5).toFixed(2)+' lakh':'₹'+(n/1e7).toFixed(2)+' cr';
-const md=t=>{t=esc(t);const L=t.split('\n');let o='',ul=false;for(const l of L){const m=l.match(/^\s*[-*]\s+(.*)/);if(m){if(!ul){o+='<ul>';ul=true}o+='<li>'+m[1]+'</li>'}else{if(ul){o+='</ul>';ul=false}if(l.trim())o+='<p>'+l+'</p>'}}if(ul)o+='</ul>';return o.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')};
+const md=t=>{t=esc(t);const L=t.split('\n');let o='',ul=false;for(const l of L){const m=l.match(/^\s*(?:[-*]|\d+\.)\s+(.*)/),h=l.match(/^\s*#{1,6}\s+(.*)/);if(m){if(!ul){o+='<ul>';ul=true}o+='<li>'+m[1]+'</li>'}else{if(ul){o+='</ul>';ul=false}if(h)o+='<p><b>'+h[1]+'</b></p>';else if(l.trim())o+='<p>'+l+'</p>'}}if(ul)o+='</ul>';return o.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')};
 async function api(p,body){const r=await fetch(p,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok){let m=r.statusText;try{m=(await r.json()).detail||m}catch(e){}throw new Error(m)}return r.json()}
 let S=null,CMP=null,chatHist=[],askHist=[],onlyCleared=false;
 
@@ -146,7 +146,7 @@ function renderCmp(){
  const V=CMP.vendors,I=CMP.items;const base=I.reduce((a,i)=>a+i.annual_qty*i.last_po_rate_inr,0);
  const eligible=v=>!onlyCleared||v.gate==='cleared';
  let best={},cheapTotal=0,cheapCleared=0,cheapNote=0,rev=0,miss=0;
- for(const i of I){let b=null,bc=null;for(const v of V){const r=rowFor(v.vendor_id,i.id);if(r.price_inr==null)continue;if(eligible(v)&&(!b||r.price_inr<b.p))b={p:r.price_inr,v:v.vendor_id};if(v.gate==='cleared'&&(!bc||r.price_inr<bc.p))bc=r}
+ for(const i of I){let b=null,bc=null;for(const v of V){const r=rowFor(v.vendor_id,i.id);if(r.price_inr==null)continue;if(eligible(v)&&(!b||r.price_inr<b.p))b={p:r.price_inr,v:v.vendor_id};if(v.gate==='cleared'&&(!bc||r.price_inr<bc.price_inr))bc=r}
   best[i.id]=b&&b.v;if(b)cheapTotal+=b.p*i.annual_qty;if(bc)cheapCleared+=bc.price_inr*i.annual_qty}
  rev=CMP.rows.filter(r=>r.status==='review').length;miss=CMP.rows.filter(r=>r.status==='missing').length;
  const kp=`<div class="kpis"><div class="kpi"><b>${cr(base)}</b><span>Baseline at last PO rates</span></div><div class="kpi"><b>${cr(cheapTotal)}</b><span>Cheapest per line${onlyCleared?' (quality-cleared only)':' (all vendors)'}</span></div><div class="kpi"><b>${cr(cheapCleared)}</b><span>Cheapest per line, quality-cleared vendors</span></div><div class="kpi"><b>${rev}</b><span>prices need your review</span></div><div class="kpi"><b>${miss}</b><span>lines not quoted</span></div></div>`;
