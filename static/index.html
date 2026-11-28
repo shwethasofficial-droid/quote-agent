@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote Agent</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16202e;--mute:#68768a;--line:#e3e7ee;--brand:#1f5eff;--ok:#157f4b;--okbg:#e6f6ee;--warn:#9a5b00;--warnbg:#fff3d9;--bad:#b3261e;--badbg:#fde8e6;--best:#d5f2e1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{background:#101828;color:#fff;padding:12px 20px;display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px;position:sticky;top:0;z-index:20}
+header h1{font-size:16px;margin:0;font-weight:650;letter-spacing:.2px}header small{color:#9fb0c8}
+nav{display:flex;gap:4px}nav button{background:transparent;border:0;color:#b9c6da;padding:8px 14px;border-radius:8px;font:inherit;cursor:pointer}
+nav button.on{background:#25344d;color:#fff}nav button .n{display:inline-block;width:18px;height:18px;line-height:18px;border-radius:9px;background:#3a4a66;font-size:11px;text-align:center;margin-right:6px}
+main{padding:20px;max-width:1500px;margin:0 auto}section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+h2{font-size:15px;margin:0 0 10px}h3{font-size:13px;margin:14px 0 6px;color:var(--mute);text-transform:uppercase;letter-spacing:.5px}
+.row{display:flex;gap:16px;align-items:flex-start}.row>*{min-width:0}
+button.p{background:var(--brand);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer}button.p:disabled{opacity:.5;cursor:default}
+button.s{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer}
+input,textarea{font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+.chip{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#eef1f6;color:#41506a;margin:0 4px 4px 0}
+.chip.ok{background:var(--okbg);color:var(--ok)}.chip.warn{background:var(--warnbg);color:var(--warn)}.chip.bad{background:var(--badbg);color:var(--bad)}
+.msgs{height:420px;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:12px;background:#fafbfc;margin-bottom:8px}
+.m{margin:0 0 10px;padding:9px 12px;border-radius:10px;max-width:92%;white-space:pre-wrap}.m.u{background:var(--brand);color:#fff;margin-left:auto}.m.a{background:#fff;border:1px solid var(--line)}
+.m.a p{margin:0 0 6px}.m.a ul{margin:4px 0 6px 18px;padding:0}
+.q{padding:6px 0;border-bottom:1px solid var(--line)}.q:last-child{border:0}
+table{border-collapse:collapse;width:100%}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mute);font-weight:600;background:#fafbfc}
+.grid{overflow:auto;max-height:70vh;border:1px solid var(--line);border-radius:10px;background:#fff}.grid th{position:sticky;top:0;z-index:5;background:#f3f5f9}
+.grid td.c{text-align:right;cursor:pointer;font-variant-numeric:tabular-nums;white-space:nowrap}.grid td.c:hover{outline:2px solid var(--brand);outline-offset:-2px}
+.c.best{background:var(--best);font-weight:700}.c.rev{box-shadow:inset 0 -3px 0 #f0b429}.c.low{box-shadow:inset 0 -3px 0 #e5534b}.c.miss{color:#a0a9b8;text-align:center!important;background:#f3f4f6}
+.c .d{display:inline-block;width:7px;height:7px;border-radius:4px;margin-right:5px;vertical-align:middle}
+.drawer{position:fixed;top:0;right:0;width:460px;max-width:100%;height:100%;background:#fff;border-left:1px solid var(--line);box-shadow:-8px 0 24px rgba(16,24,40,.12);padding:18px;overflow:auto;transform:translateX(105%);transition:.2s;z-index:50}
+.drawer.on{transform:none}.drawer .x{float:right;cursor:pointer;font-size:20px;border:0;background:none}
+.quote{background:#f6f8fb;border-left:3px solid var(--brand);padding:8px 10px;font-family:ui-monospace,Menlo,monospace;font-size:12px;white-space:pre-wrap;word-break:break-word;border-radius:4px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:14px}.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}.kpi b{display:block;font-size:20px}.kpi span{color:var(--mute);font-size:12px}
+.vh{cursor:pointer;min-width:150px}.vh:hover{background:#e9eefb}
+.small{font-size:12px;color:var(--mute)}.err{color:var(--bad)}
+.sug{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.sug button{background:#eef3ff;color:#2749a8;border:0;border-radius:14px;padding:5px 10px;font:inherit;font-size:12px;cursor:pointer;text-align:left}
+details summary{cursor:pointer;color:var(--mute);font-size:12px;margin:6px 0}
+.art{margin:8px 0;border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;overflow:auto}.art h4{margin:0 0 6px;font-size:13px}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid #cdd5e3;border-top-color:var(--brand);border-radius:50%;animation:r .8s linear infinite;vertical-align:middle;margin-right:6px}@keyframes r{to{transform:rotate(360deg)}}
+@media(max-width:900px){.row{flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Quote Agent <small id="hmeta"></small></h1>
+  <nav id="nav">
+    <button data-t="rfx" class="on"><span class="n">1</span>Draft RFx</button>
+    <button data-t="inbox"><span class="n">2</span>Vendor replies</button>
+    <button data-t="cmp"><span class="n">3</span>Comparison</button>
+    <button data-t="ask"><span class="n">4</span>Ask the data</button>
+  </nav>
+</header>
+<main>
+<section id="rfx" class="on">
+  <div class="row">
+    <div class="card" style="flex:1">
+      <h2>RFx co-pilot</h2>
+      <div class="small" style="margin-bottom:8px">Talk to it like a colleague. It edits scope, terms and the questionnaire; the 30 line items come from the ERP item master.</div>
+      <div class="msgs" id="cmsgs"></div>
+      <div class="sug" id="csug"></div>
+      <div style="display:flex;gap:8px"><input id="cin" placeholder="e.g. Make payment terms Net 60 and add a question on food-contact safety certificates"><button class="p" id="csend">Send</button></div>
+    </div>
+    <div style="flex:1">
+      <div class="card"><h2 id="rtitle"></h2><div id="rmeta" class="small"></div><h3>Scope</h3><div id="rscope"></div><h3>Commercial terms</h3><ul id="rterms" style="margin:0 0 0 18px;padding:0"></ul>
+        <h3>Questionnaire <span class="small">(gate = pass/fail)</span></h3><div id="rq"></div>
+        <details><summary id="ritemsum"></summary><table id="ritems"></table></details>
+        <div style="margin-top:14px;display:flex;gap:8px;align-items:center"><button class="p" id="sendbtn">Send RFx to 5 vendors</button><button class="s" id="resetbtn">Reset draft</button><span class="small" id="sendmsg"></span></div>
+      </div>
+      <div class="card" id="outbox" style="display:none"><h2>Outbox</h2><div id="outlist"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="inbox">
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div><h2 style="margin:0">Replies, exactly as vendors sent them</h2><div class="small">Five vendors, five formats. Nobody used our template. The extractor reads each one with a multimodal model (live call).</div></div>
+      <div style="display:flex;gap:8px"><button class="s" id="recvbtn">Simulate replies arriving</button><button class="p" id="extractall" disabled>Extract all (live)</button></div>
+    </div>
+  </div>
+  <div id="vlist"></div>
+</section>
+
+<section id="cmp"><div id="cmpbody"><div class="card">No extracted quotes yet. Go to step 2 and run the extraction.</div></div></section>
+
+<section id="ask">
+  <div class="row">
+    <div class="card" style="flex:2">
+      <h2>Ask the comparison</h2>
+      <div class="small" style="margin-bottom:8px">The model writes its own SQL over the extracted data. Open "queries run" under any answer to audit it.</div>
+      <div class="msgs" id="amsgs" style="height:520px"></div>
+      <div class="sug" id="asug"></div>
+      <div style="display:flex;gap:8px"><input id="ain" placeholder="Ask anything about the quotes..."><button class="p" id="asend">Ask</button></div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="drawer" id="drawer"></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const inr=n=>n==null?'-':'₹'+Number(n).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const cr=n=>n==null?'-':Math.abs(n)<1e7?'₹'+(n/1e5).toFixed(2)+' lakh':'₹'+(n/1e7).toFixed(2)+' cr';
+const md=t=>{t=esc(t);const L=t.split('\n');let o='',ul=false;for(const l of L){const m=l.match(/^\s*[-*]\s+(.*)/);if(m){if(!ul){o+='<ul>';ul=true}o+='<li>'+m[1]+'</li>'}else{if(ul){o+='</ul>';ul=false}if(l.trim())o+='<p>'+l+'</p>'}}if(ul)o+='</ul>';return o.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')};
+async function api(p,body){const r=await fetch(p,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok){let m=r.statusText;try{m=(await r.json()).detail||m}catch(e){}throw new Error(m)}return r.json()}
+let S=null,CMP=null,chatHist=[],askHist=[],onlyCleared=false;
+
+$$('#nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+function show(t){$$('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$$('section').forEach(s=>s.classList.toggle('on',s.id===t));if(t==='cmp')loadCmp();closeDrawer()}
+
+/* ---------- step 1 ---------- */
+function renderRfx(){const r=S.rfx;$('#rtitle').textContent=r.title;$('#rmeta').textContent=`${r.buyer} · ${r.category} · due ${r.due_date} · ${r.items.length} line items`;
+ $('#rscope').textContent=r.scope;$('#rterms').innerHTML=r.terms.map(t=>`<li>${esc(t)}</li>`).join('');
+ $('#rq').innerHTML=r.questionnaire.map(q=>`<div class="q"><b>${q.id}</b> ${esc(q.text)} ${q.gate?'<span class="chip bad">gate</span>':''}</div>`).join('');
+ const tot=r.items.reduce((a,i)=>a+i.annual_qty*i.last_po_rate_inr,0);
+ $('#ritemsum').textContent=`30 line items from the item master (baseline ${cr(tot)} at last PO rates)`;
+ $('#ritems').innerHTML='<tr><th>ID</th><th>Item</th><th>Wt kg</th><th>Annual qty</th><th>Last PO ₹/pc</th></tr>'+r.items.map(i=>`<tr><td>${i.id}</td><td>${esc(i.desc)}</td><td>${i.unit_weight_kg}</td><td>${i.annual_qty.toLocaleString('en-IN')}</td><td>${i.last_po_rate_inr}</td></tr>`).join('')}
+function addMsg(box,cls,html){const d=document.createElement('div');d.className='m '+cls;d.innerHTML=html;$(box).appendChild(d);$(box).scrollTop=1e9;return d}
+async function csend(text){text=text||$('#cin').value.trim();if(!text)return;$('#cin').value='';chatHist.push({role:'user',text});addMsg('#cmsgs','u',esc(text));const w=addMsg('#cmsgs','a','<span class="spin"></span>thinking...');
+ try{const r=await api('/api/copilot',{messages:chatHist});chatHist.push({role:'model',text:r.reply});w.innerHTML=md(r.reply)+(r.changed.length?`<div class="small">Updated: ${r.changed.join(', ')}</div>`:'');S.rfx=r.rfx;renderRfx()}catch(e){w.innerHTML='<span class="err">'+esc(e.message)+'</span>'}}
+$('#csend').onclick=()=>csend();$('#cin').onkeydown=e=>{if(e.key==='Enter')csend()};
+$('#csug').innerHTML=['Add a question asking vendors for their food-contact safety certificate','Make payment terms Net 60','Tighten the rejection-rate gate to 1.5%'].map(t=>`<button>${t}</button>`).join('');
+$$('#csug button').forEach(b=>b.onclick=()=>csend(b.textContent));
+$('#resetbtn').onclick=async()=>{await api('/api/copilot/reset',{});await init();chatHist=[];$('#cmsgs').innerHTML='';greet()};
+function greet(){addMsg('#cmsgs','a',md("Hi. I've loaded the FY27 corrugated rate-contract draft from the item master: 30 lines, a 10-question vendor questionnaire with three quality gates (ISO 9001, rejection rate, AQL), and Net 45 terms.\n\nTell me what to change, or send it out."))}
+$('#sendbtn').onclick=async()=>{const r=await api('/api/send',{});S.sent=r;renderOutbox();$('#sendmsg').textContent='Sent (SMTP is simulated).'};
+function renderOutbox(){if(!S.sent){$('#outbox').style.display='none';return}$('#outbox').style.display='';$('#outlist').innerHTML=`<div class="small">Sent ${S.sent.at}</div>`+S.sent.emails.map(e=>`<details><summary>To ${esc(e.vendor)} &lt;${esc(e.to)}&gt;</summary><div class="quote">${esc(e.subject)}\n\n${esc(e.body)}</div></details>`).join('')}
+
+/* ---------- step 2 ---------- */
+function renderInbox(){const sent=!!S.sent;$('#recvbtn').disabled=!sent;$('#recvbtn').textContent=S.received?'Replies received':'Simulate replies arriving';
+ const ready=S.received;$('#extractall').disabled=!ready;
+ $('#vlist').innerHTML=S.vendors.map(v=>`<div class="card" id="v-${v.id}"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><b>${esc(v.name)}</b> <span class="small">${esc(v.email)}</span><div style="margin-top:6px">${ready?v.files.map(f=>`<a class="chip" href="/api/file/${v.id}/${encodeURIComponent(f)}" target="_blank">${esc(f)}</a>`).join(''):'<span class="small">waiting for reply...</span>'}</div></div>
+ <div style="text-align:right"><span class="chip ${v.extracted?'ok':''}" id="st-${v.id}">${v.extracted?'extracted'+(v.model?' · '+esc(v.model):''):'not read yet'}</span><div><button class="s" ${ready?'':'disabled'} onclick="extractOne('${v.id}')">${v.extracted?'Re-read live':'Read'}</button></div></div></div></div>`).join('')}
+$('#recvbtn').onclick=async()=>{await api('/api/receive',{});S.received=true;renderInbox()};
+async function extractOne(v){const st=$('#st-'+v);st.className='chip warn';st.innerHTML='<span class="spin"></span>reading...';try{const r=await api('/api/extract/'+v,{});st.className='chip ok';st.textContent=`${r.lines} lines read in ${r.seconds}s`;S.vendors.find(x=>x.id===v).extracted=true}catch(e){st.className='chip bad';st.textContent='failed: '+e.message.slice(0,120)}}
+$('#extractall').onclick=async()=>{$('#extractall').disabled=true;await Promise.all(S.vendors.map(v=>extractOne(v.id)));$('#extractall').disabled=false;CMP=null}
+
+/* ---------- step 3 ---------- */
+async function loadCmp(){CMP=await api('/api/comparison');if(CMP.empty){$('#cmpbody').innerHTML='<div class="card">No extracted quotes yet. Run step 2 first.</div>';return}renderCmp()}
+function rowFor(v,i){return CMP.rows.find(r=>r.vendor_id===v&&r.item_id===i)}
+function renderCmp(){
+ const V=CMP.vendors,I=CMP.items;const base=I.reduce((a,i)=>a+i.annual_qty*i.last_po_rate_inr,0);
+ const eligible=v=>!onlyCleared||v.gate==='cleared';
+ let best={},cheapTotal=0,cheapCleared=0,cheapNote=0,rev=0,miss=0;
+ for(const i of I){let b=null,bc=null;for(const v of V){const r=rowFor(v.vendor_id,i.id);if(r.price_inr==null)continue;if(eligible(v)&&(!b||r.price_inr<b.p))b={p:r.price_inr,v:v.vendor_id};if(v.gate==='cleared'&&(!bc||r.price_inr<bc.p))bc=r}
+  best[i.id]=b&&b.v;if(b)cheapTotal+=b.p*i.annual_qty;if(bc)cheapCleared+=bc.price_inr*i.annual_qty}
+ rev=CMP.rows.filter(r=>r.status==='review').length;miss=CMP.rows.filter(r=>r.status==='missing').length;
+ const kp=`<div class="kpis"><div class="kpi"><b>${cr(base)}</b><span>Baseline at last PO rates</span></div><div class="kpi"><b>${cr(cheapTotal)}</b><span>Cheapest per line${onlyCleared?' (quality-cleared only)':' (all vendors)'}</span></div><div class="kpi"><b>${cr(cheapCleared)}</b><span>Cheapest per line, quality-cleared vendors</span></div><div class="kpi"><b>${rev}</b><span>prices need your review</span></div><div class="kpi"><b>${miss}</b><span>lines not quoted</span></div></div>`;
+ const head=V.map(v=>{const g=v.gate==='cleared'?'<span class="chip ok">quality cleared</span>':v.gate==='unverified'?'<span class="chip warn">unverified</span>':'<span class="chip bad">quality not cleared</span>';
+  return `<th class="vh" onclick="vendorDrawer('${v.vendor_id}')"><b>${esc(v.name)}</b><br>${g}<br><span class="chip ${v.lines_quoted<v.lines_total?'warn':''}">${v.lines_quoted}/${v.lines_total} lines</span><span class="chip">freight ${esc(v.freight).replace('_',' ')}</span>${v.currency!=='INR'?'<span class="chip warn">'+v.currency+'</span>':''}${v.discount_pct?`<span class="chip">${v.discount_pct}% disc*</span>`:''}</th>`}).join('');
+ const body=I.map(i=>`<tr><td class="small" style="white-space:nowrap"><b>${i.id}</b></td><td style="min-width:230px">${esc(i.desc)}<div class="small">${i.annual_qty.toLocaleString('en-IN')} pcs · last PO ${i.last_po_rate_inr}</div></td>`+V.map(v=>{const r=rowFor(v.vendor_id,i.id);
+  if(r.price_inr==null)return `<td class="c miss" onclick="cellDrawer('${v.vendor_id}','${i.id}')">not quoted</td>`;
+  const cl=['c'];if(best[i.id]===v.vendor_id)cl.push('best');if(r.status==='review')cl.push(r.confidence<.5?'low':'rev');
+  const dot=r.status==='ok'?'#2faa6b':(r.confidence<.5?'#e5534b':'#f0b429');
+  return `<td class="${cl.join(' ')}" onclick="cellDrawer('${v.vendor_id}','${i.id}')"><span class="d" style="background:${dot}"></span>${r.price_inr.toFixed(2)}</td>`}).join('')+'</tr>').join('');
+ $('#cmpbody').innerHTML=`<div class="card">${kp}<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:10px"><label><input type="checkbox" id="oc" ${onlyCleared?'checked':''} style="width:auto"> Highlight best only among quality-cleared vendors</label>
+ <label class="small">USD→INR assumed <input id="fx" type="number" step="0.5" value="${CMP.settings.fx_usd_inr}" style="width:80px;display:inline"></label><span class="small">₹ per piece, ex-freight, ex-GST. Green = lowest. Underline: <span class="chip warn">amber</span> needs review, <span class="chip bad">red</span> low confidence. Click any cell for its source. *Discounts are conditional and not applied.</span></div>
+ <div class="grid"><table><thead><tr><th>ID</th><th>Item</th>${head}</tr></thead><tbody>${body}</tbody></table></div></div>`;
+ $('#oc').onchange=e=>{onlyCleared=e.target.checked;renderCmp()};$('#fx').onchange=async e=>{CMP=await api('/api/settings',{fx_usd_inr:parseFloat(e.target.value)});renderCmp()}}
+
+function closeDrawer(){$('#drawer').classList.remove('on')}
+function openDrawer(h){$('#drawer').innerHTML='<button class="x" onclick="closeDrawer()">×</button>'+h;$('#drawer').classList.add('on')}
+async function cellDrawer(v,i){const r=rowFor(v,i),ven=CMP.vendors.find(x=>x.vendor_id===v),it=CMP.items.find(x=>x.id===i);
+ let view='';if(r.source_file){const ext=r.source_file.split('.').pop().toLowerCase();const u=`/api/file/${v}/${encodeURIComponent(r.source_file)}`;view=['jpg','jpeg','png'].includes(ext)?`<a href="${u}" target="_blank"><img src="${u}" style="width:100%;border:1px solid var(--line);border-radius:8px;margin-top:8px"></a>`:`<a class="chip" href="${u}" target="_blank">Open original: ${esc(r.source_file)}</a>`}
+ openDrawer(`<h2>${esc(it.id)} · ${esc(ven.name)}</h2><div class="small">${esc(it.desc)}</div>`+(r.status==='missing'?`<p><span class="chip warn">Not quoted</span></p><p>${esc(r.flags)}</p>`:
+ `<h3>Normalised</h3><div style="font-size:22px;font-weight:650">${inr(r.price_inr)} <span class="small">per piece</span></div><div class="small">Line value ${cr(r.line_value)} at ${it.annual_qty.toLocaleString('en-IN')} pcs · last PO ${inr(it.last_po_rate_inr)}</div>
+ <h3>As the vendor wrote it</h3><div>${r.native_price==null?'<i>no number stated</i>':esc(r.native_price)+' '+esc(r.native_ccy)+' · '+esc((r.basis||'').replaceAll('_',' '))}</div><div class="small">${esc(r.notes)}</div>
+ <h3>Confidence</h3><span class="chip ${r.status==='ok'?'ok':r.confidence<.5?'bad':'warn'}">${Math.round(r.confidence*100)}% · ${r.status}</span>${r.flags?`<div style="margin-top:6px">${r.flags.split('; ').map(f=>`<div class="chip warn" style="white-space:normal">${esc(f)}</div>`).join('')}</div>`:'<div class="small">No flags. Price passed the unit-plausibility and cross-vendor checks.</div>'}
+ <h3>Where it was read</h3><div class="small">${esc(r.source_file)}</div><div class="quote">${esc(r.source_quote)}</div>${view}`))}
+function vendorDrawer(v){const ven=CMP.vendors.find(x=>x.vendor_id===v);const qa=CMP.qa.filter(q=>q.vendor_id===v),docs=CMP.docs.filter(d=>d.vendor_id===v);
+ openDrawer(`<h2>${esc(ven.name)}</h2><div>${ven.files.split(', ').map(f=>`<a class="chip" href="/api/file/${v}/${encodeURIComponent(f)}" target="_blank">${esc(f)}</a>`).join('')}</div>
+ <h3>Quality gate</h3><span class="chip ${ven.gate==='cleared'?'ok':ven.gate==='unverified'?'warn':'bad'}">${ven.gate.replace('_',' ')}</span><ul style="margin:6px 0 0 18px;padding:0">${ven.gate_reasons.split('; ').map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <h3>Commercial terms</h3><div class="small">Freight: ${esc(ven.freight)} ${esc(ven.freight_note)}<br>Discount: ${ven.discount_pct?ven.discount_pct+'% · '+esc(ven.discount_condition):'none'}<br>Payment: ${esc(ven.payment_terms)} · Validity: ${ven.validity_days??'?'} days · Lead time: ${ven.lead_time_days??'?'} days</div>
+ <h3>Flagged by the reader</h3>${ven.issues?ven.issues.split(' | ').map(x=>`<div class="chip warn" style="white-space:normal">${esc(x)}</div>`).join(''):'<span class="small">none</span>'}
+ <h3>Attached documents</h3>${docs.map(d=>`<div class="small"><b>${esc(d.file)}</b> · ${esc(d.doc_type)}${d.valid_until?' · valid until '+esc(d.valid_until):''}</div>`).join('')||'<span class="small">none</span>'}
+ <h3>Questionnaire answers</h3>${qa.map(q=>`<div class="q"><b>${q.q_id}</b> ${q.gate?'<span class="chip bad">gate</span>':''}<div class="small">${esc(q.question)}</div>${esc(q.answer)}<div class="small">“${esc(q.source_quote)}” · ${Math.round(q.confidence*100)}%</div></div>`).join('')}`)}
+
+/* ---------- step 4 ---------- */
+const SUG=["What if we split it, cheapest per line, but only among vendors who cleared the quality questionnaire? What does that save vs last year's rates?","Show me a chart of total cost by vendor for the lines each one actually quoted, and be clear about coverage gaps.","Which prices should I not trust yet, and why? Rank by rupee exposure.","Export a CSV of the cheapest cleared vendor per line with the source of each price."];
+$('#asug').innerHTML=SUG.map(t=>`<button>${esc(t)}</button>`).join('');$$('#asug button').forEach(b=>b.onclick=()=>asend(b.textContent));
+async function asend(text){text=text||$('#ain').value.trim();if(!text)return;$('#ain').value='';askHist.push({role:'user',text});addMsg('#amsgs','u',esc(text));const w=addMsg('#amsgs','a','<span class="spin"></span>reading the data...');
+ try{const r=await api('/api/analyst',{messages:askHist});askHist.push({role:'model',text:r.text});let h='';
+  for(const a of r.artifacts){if(a.type==='table')h+=`<div class="art"><h4>${esc(a.title)}</h4><table><tr>${a.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${a.rows.map(rw=>'<tr>'+rw.map(c=>`<td>${typeof c==='number'?(Number.isInteger(c)?c.toLocaleString('en-IN'):c.toLocaleString('en-IN',{maximumFractionDigits:2})):esc(c)}</td>`).join('')+'</tr>').join('')}</table></div>`;
+   else if(a.type==='chart')h+=`<div class="art"><h4>${esc(a.title)}</h4><canvas data-chart='${esc(JSON.stringify(a))}' height="${a.chart_type==='horizontal_bar'?200:160}"></canvas></div>`;
+   else if(a.type==='export'){h+=`<div class="art"><button class="s" data-csv="${btoa(unescape(encodeURIComponent(a.csv)))}" data-fn="${esc(a.filename)}">Download ${esc(a.filename)} (${a.rows} rows)</button></div>`}}
+  w.innerHTML=h+md(r.text)+(r.caveats&&r.caveats.length?`<div class="art" style="background:#fff8e6;border-color:#f0d58a"><h4>Check before acting <span class="small">(generated from the data, not by the model)</span></h4>${r.caveats.map(c=>`<div><b>${esc(c.vendor)}</b><ul>${c.items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`:'')+(r.steps.length?`<details><summary>${r.steps.length} queries run</summary>${r.steps.map(s=>`<div class="quote" style="margin-bottom:4px">${esc(s)}</div>`).join('')}</details>`:'');
+  w.querySelectorAll('canvas').forEach(drawChart);w.querySelectorAll('button[data-csv]').forEach(b=>b.onclick=()=>{const u=URL.createObjectURL(new Blob([decodeURIComponent(escape(atob(b.dataset.csv)))],{type:'text/csv'}));const a=document.createElement('a');a.href=u;a.download=b.dataset.fn;a.click()});$('#amsgs').scrollTop=1e9}
+ catch(e){w.innerHTML='<span class="err">'+esc(e.message)+'</span>'}}
+function drawChart(cv){const a=JSON.parse(cv.dataset.chart);const ci=a.columns.indexOf('label'),vi=a.columns.indexOf('value'),si=a.columns.indexOf('series');const labels=[...new Set(a.rows.map(r=>r[ci]))];
+ let ds;if(si>=0){const ss=[...new Set(a.rows.map(r=>r[si]))];ds=ss.map(s=>({label:s,data:labels.map(l=>(a.rows.find(r=>r[ci]===l&&r[si]===s)||[])[vi]??null)}))}else ds=[{label:a.y_label||'value',data:labels.map(l=>a.rows.find(r=>r[ci]===l)[vi])}];
+ const pal=['#1f5eff','#2faa6b','#f0b429','#e5534b','#7a5af8','#06aed4'];ds.forEach((d,i)=>{d.backgroundColor=pal[i%6];d.borderColor=pal[i%6]});
+ new Chart(cv,{type:a.chart_type==='line'?'line':'bar',data:{labels,datasets:ds},options:{indexAxis:a.chart_type==='horizontal_bar'?'y':'x',plugins:{legend:{display:ds.length>1}},scales:{[a.chart_type==='horizontal_bar'?'x':'y']:{title:{display:!!a.y_label,text:a.y_label}}}}})}
+$('#ain').onkeydown=e=>{if(e.key==='Enter')asend()};
+
+async function init(){S=await api('/api/state');$('#hmeta').textContent=S.rfx.buyer+' · '+S.rfx.category;renderRfx();renderOutbox();renderInbox()}
+init().then(greet);
+</script>
+</body>
+</html>

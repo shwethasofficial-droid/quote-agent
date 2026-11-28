@@ -1,0 +1,381 @@
+{
+  "title": "Corrugated packaging - FY27 annual rate contract",
+  "buyer": "Sunrise Foods Pvt Ltd",
+  "category": "Corrugated packaging",
+  "delivery": "Pune plant, Maharashtra",
+  "currency": "INR",
+  "issue_date": "2026-11-02",
+  "due_date": "2026-11-11",
+  "scope": "Annual supply of 30 corrugated packaging items (shipper cartons, mailers, partitions, pads, pallet sleeves) for the Pune and Hosur plants. Estimated annual value about INR 4 crore.",
+  "terms": [
+    "Payment: Net 45 days from invoice",
+    "Delivery within 21 days of PO, to Pune plant",
+    "Prices valid for at least 30 days",
+    "Quote freight separately; GST 18% extra",
+    "Batch inspection at AQL 1.5; rejected lots replaced at vendor cost"
+  ],
+  "questionnaire": [
+    {
+      "id": "Q1",
+      "text": "Is your plant ISO 9001 certified? Attach a valid certificate.",
+      "gate": true,
+      "type": "yes_no+doc"
+    },
+    {
+      "id": "Q2",
+      "text": "Do you comply with food-contact safe board / adhesives (FSSAI-compliant)?",
+      "gate": false,
+      "type": "yes_no"
+    },
+    {
+      "id": "Q3",
+      "text": "Monthly production capacity for corrugated boxes (pieces)?",
+      "gate": false,
+      "type": "number"
+    },
+    {
+      "id": "Q4",
+      "text": "Standard lead time from PO to delivery (days)?",
+      "gate": false,
+      "type": "number"
+    },
+    {
+      "id": "Q5",
+      "text": "Which payment terms can you accept?",
+      "gate": false,
+      "type": "text"
+    },
+    {
+      "id": "Q6",
+      "text": "Customer rejection rate over the last 12 months (%)? (Gate: must be 2% or less)",
+      "gate": true,
+      "type": "number"
+    },
+    {
+      "id": "Q7",
+      "text": "Do you accept our batch inspection at AQL 1.5?",
+      "gate": true,
+      "type": "yes_no"
+    },
+    {
+      "id": "Q8",
+      "text": "How many days is your price valid?",
+      "gate": false,
+      "type": "number"
+    },
+    {
+      "id": "Q9",
+      "text": "Two reference customers of similar volume?",
+      "gate": false,
+      "type": "text"
+    },
+    {
+      "id": "Q10",
+      "text": "Any deviation from the specification or commercial terms?",
+      "gate": false,
+      "type": "text"
+    }
+  ],
+  "items": [
+    {
+      "id": "CB-01",
+      "desc": "RSC shipper carton, 3-ply, 300x200x150 mm",
+      "ply": 3,
+      "size": "300x200x150",
+      "unit_weight_kg": 0.162,
+      "annual_qty": 210000,
+      "uom": "pcs",
+      "last_po_rate_inr": 6.4
+    },
+    {
+      "id": "CB-02",
+      "desc": "RSC shipper carton, 3-ply, 400x300x250 mm",
+      "ply": 3,
+      "size": "400x300x250",
+      "unit_weight_kg": 0.345,
+      "annual_qty": 157500,
+      "uom": "pcs",
+      "last_po_rate_inr": 13.63
+    },
+    {
+      "id": "CB-03",
+      "desc": "RSC shipper carton, 3-ply, 450x300x300 mm",
+      "ply": 3,
+      "size": "450x300x300",
+      "unit_weight_kg": 0.401,
+      "annual_qty": 105000,
+      "uom": "pcs",
+      "last_po_rate_inr": 15.85
+    },
+    {
+      "id": "CB-04",
+      "desc": "RSC shipper carton, 3-ply, 500x350x300 mm",
+      "ply": 3,
+      "size": "500x350x300",
+      "unit_weight_kg": 0.49,
+      "annual_qty": 79000,
+      "uom": "pcs",
+      "last_po_rate_inr": 19.36
+    },
+    {
+      "id": "CB-05",
+      "desc": "RSC shipper carton, 3-ply, 600x400x300 mm",
+      "ply": 3,
+      "size": "600x400x300",
+      "unit_weight_kg": 0.617,
+      "annual_qty": 52500,
+      "uom": "pcs",
+      "last_po_rate_inr": 24.38
+    },
+    {
+      "id": "CB-06",
+      "desc": "RSC shipper carton, 3-ply, 600x400x400 mm",
+      "ply": 3,
+      "size": "600x400x400",
+      "unit_weight_kg": 0.703,
+      "annual_qty": 35000,
+      "uom": "pcs",
+      "last_po_rate_inr": 27.78
+    },
+    {
+      "id": "CB-07",
+      "desc": "RSC shipper carton, 5-ply, 400x300x250 mm",
+      "ply": 5,
+      "size": "400x300x250",
+      "unit_weight_kg": 0.64,
+      "annual_qty": 122500,
+      "uom": "pcs",
+      "last_po_rate_inr": 27.96
+    },
+    {
+      "id": "CB-08",
+      "desc": "RSC shipper carton, 5-ply, 450x350x300 mm",
+      "ply": 5,
+      "size": "450x350x300",
+      "unit_weight_kg": 0.857,
+      "annual_qty": 96000,
+      "uom": "pcs",
+      "last_po_rate_inr": 37.43
+    },
+    {
+      "id": "CB-09",
+      "desc": "RSC shipper carton, 5-ply, 500x400x350 mm",
+      "ply": 5,
+      "size": "500x400x350",
+      "unit_weight_kg": 1.105,
+      "annual_qty": 70000,
+      "uom": "pcs",
+      "last_po_rate_inr": 48.27
+    },
+    {
+      "id": "CB-10",
+      "desc": "RSC shipper carton, 5-ply, 550x400x400 mm",
+      "ply": 5,
+      "size": "550x400x400",
+      "unit_weight_kg": 1.241,
+      "annual_qty": 61000,
+      "uom": "pcs",
+      "last_po_rate_inr": 54.21
+    },
+    {
+      "id": "CB-11",
+      "desc": "RSC shipper carton, 5-ply, 600x450x400 mm",
+      "ply": 5,
+      "size": "600x450x400",
+      "unit_weight_kg": 1.452,
+      "annual_qty": 52500,
+      "uom": "pcs",
+      "last_po_rate_inr": 63.42
+    },
+    {
+      "id": "CB-12",
+      "desc": "RSC shipper carton, 5-ply, 650x450x450 mm",
+      "ply": 5,
+      "size": "650x450x450",
+      "unit_weight_kg": 1.607,
+      "annual_qty": 31500,
+      "uom": "pcs",
+      "last_po_rate_inr": 70.19
+    },
+    {
+      "id": "CB-13",
+      "desc": "RSC shipper carton, 5-ply, 700x500x450 mm",
+      "ply": 5,
+      "size": "700x500x450",
+      "unit_weight_kg": 1.846,
+      "annual_qty": 21000,
+      "uom": "pcs",
+      "last_po_rate_inr": 80.63
+    },
+    {
+      "id": "CB-14",
+      "desc": "RSC shipper carton, 5-ply, 750x500x500 mm",
+      "ply": 5,
+      "size": "750x500x500",
+      "unit_weight_kg": 2.021,
+      "annual_qty": 14000,
+      "uom": "pcs",
+      "last_po_rate_inr": 88.28
+    },
+    {
+      "id": "CB-15",
+      "desc": "RSC shipper carton, 7-ply, 600x400x400 mm",
+      "ply": 7,
+      "size": "600x400x400",
+      "unit_weight_kg": 1.924,
+      "annual_qty": 16000,
+      "uom": "pcs",
+      "last_po_rate_inr": 98.05
+    },
+    {
+      "id": "CB-16",
+      "desc": "RSC shipper carton, 7-ply, 800x600x500 mm",
+      "ply": 7,
+      "size": "800x600x500",
+      "unit_weight_kg": 3.658,
+      "annual_qty": 9000,
+      "uom": "pcs",
+      "last_po_rate_inr": 186.41
+    },
+    {
+      "id": "CB-17",
+      "desc": "RSC shipper carton, 7-ply, 900x600x600 mm",
+      "ply": 7,
+      "size": "900x600x600",
+      "unit_weight_kg": 4.265,
+      "annual_qty": 4500,
+      "uom": "pcs",
+      "last_po_rate_inr": 217.34
+    },
+    {
+      "id": "CB-18",
+      "desc": "Die-cut mailer box, 3-ply E-flute, 250x180x80 mm",
+      "ply": 3,
+      "size": "250x180x80",
+      "unit_weight_kg": 0.077,
+      "annual_qty": 105000,
+      "uom": "pcs",
+      "last_po_rate_inr": 3.68
+    },
+    {
+      "id": "CB-19",
+      "desc": "Die-cut mailer box, 3-ply E-flute, 320x230x100 mm",
+      "ply": 3,
+      "size": "320x230x100",
+      "unit_weight_kg": 0.124,
+      "annual_qty": 70000,
+      "uom": "pcs",
+      "last_po_rate_inr": 5.93
+    },
+    {
+      "id": "CB-20",
+      "desc": "Die-cut mailer box, 3-ply E-flute, 380x280x120 mm",
+      "ply": 3,
+      "size": "380x280x120",
+      "unit_weight_kg": 0.179,
+      "annual_qty": 44000,
+      "uom": "pcs",
+      "last_po_rate_inr": 8.56
+    },
+    {
+      "id": "CB-21",
+      "desc": "Die-cut mailer box, 3-ply E-flute, 450x330x150 mm",
+      "ply": 3,
+      "size": "450x330x150",
+      "unit_weight_kg": 0.256,
+      "annual_qty": 26000,
+      "uom": "pcs",
+      "last_po_rate_inr": 12.25
+    },
+    {
+      "id": "CB-22",
+      "desc": "Corrugated partition set (divider), 3-ply, 380x280x100 mm",
+      "ply": 3,
+      "size": "380x280x100",
+      "unit_weight_kg": 0.05,
+      "annual_qty": 52500,
+      "uom": "pcs",
+      "last_po_rate_inr": 1.87
+    },
+    {
+      "id": "CB-23",
+      "desc": "Corrugated partition set (divider), 3-ply, 500x380x120 mm",
+      "ply": 3,
+      "size": "500x380x120",
+      "unit_weight_kg": 0.08,
+      "annual_qty": 38500,
+      "uom": "pcs",
+      "last_po_rate_inr": 3.0
+    },
+    {
+      "id": "CB-24",
+      "desc": "Corrugated partition set (divider), 3-ply, 600x400x150 mm",
+      "ply": 3,
+      "size": "600x400x150",
+      "unit_weight_kg": 0.113,
+      "annual_qty": 26000,
+      "uom": "pcs",
+      "last_po_rate_inr": 4.23
+    },
+    {
+      "id": "CB-25",
+      "desc": "Corrugated partition set (divider), 3-ply, 400x300x90 mm",
+      "ply": 3,
+      "size": "400x300x90",
+      "unit_weight_kg": 0.048,
+      "annual_qty": 31500,
+      "uom": "pcs",
+      "last_po_rate_inr": 1.8
+    },
+    {
+      "id": "CB-26",
+      "desc": "Corrugated layer pad / sheet, 3-ply, 1000x800 mm",
+      "ply": 3,
+      "size": "1000x800",
+      "unit_weight_kg": 0.336,
+      "annual_qty": 35000,
+      "uom": "pcs",
+      "last_po_rate_inr": 11.88
+    },
+    {
+      "id": "CB-27",
+      "desc": "Corrugated layer pad / sheet, 3-ply, 1200x1000 mm",
+      "ply": 3,
+      "size": "1200x1000",
+      "unit_weight_kg": 0.504,
+      "annual_qty": 17500,
+      "uom": "pcs",
+      "last_po_rate_inr": 17.82
+    },
+    {
+      "id": "CB-28",
+      "desc": "Corrugated layer pad / sheet, 3-ply, 800x600 mm",
+      "ply": 3,
+      "size": "800x600",
+      "unit_weight_kg": 0.202,
+      "annual_qty": 52500,
+      "uom": "pcs",
+      "last_po_rate_inr": 7.14
+    },
+    {
+      "id": "CB-29",
+      "desc": "Pallet sleeve / top cap, 5-ply, 1200x1000x150 mm",
+      "ply": 5,
+      "size": "1200x1000x150",
+      "unit_weight_kg": 1.888,
+      "annual_qty": 10500,
+      "uom": "pcs",
+      "last_po_rate_inr": 86.39
+    },
+    {
+      "id": "CB-30",
+      "desc": "Pallet sleeve / top cap, 5-ply, 1100x1100x150 mm",
+      "ply": 5,
+      "size": "1100x1100x150",
+      "unit_weight_kg": 1.888,
+      "annual_qty": 7000,
+      "uom": "pcs",
+      "last_po_rate_inr": 86.39
+    }
+  ]
+}

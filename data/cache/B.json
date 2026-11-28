@@ -1,0 +1,501 @@
+{
+ "vendor_name": "Orient Corrugators Pvt Ltd",
+ "lines": [
+  {
+   "item_id": "CB-01",
+   "quoted_price": 589,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-01 RSC shipper carton / 3-ply, 300x200x150 mm 589",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 3-ply, 300x200x150 mm"
+  },
+  {
+   "item_id": "CB-02",
+   "quoted_price": 1264,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-02 RSC shipper carton / 3-ply, 400x300x250 mm 1,264",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 3-ply, 400x300x250 mm"
+  },
+  {
+   "item_id": "CB-03",
+   "quoted_price": 1455,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-03 RSC shipper carton / 3-ply, 450x300x300 mm 1,455",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 3-ply, 450x300x300 mm"
+  },
+  {
+   "item_id": "CB-04",
+   "quoted_price": 1798,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-04 RSC shipper carton / 3-ply, 500x350x300 mm 1,798",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 3-ply, 500x350x300 mm"
+  },
+  {
+   "item_id": "CB-05",
+   "quoted_price": 2232,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-05 RSC shipper carton / 3-ply, 600x400x300 mm 2,232",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 3-ply, 600x400x300 mm"
+  },
+  {
+   "item_id": "CB-06",
+   "quoted_price": 2512,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-06 RSC shipper carton / 3-ply, 600x400x400 mm 2,512",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 3-ply, 600x400x400 mm"
+  },
+  {
+   "item_id": "CB-07",
+   "quoted_price": 2656,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-07 RSC shipper carton / 5-ply, 400x300x250 mm 2,656",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 400x300x250 mm"
+  },
+  {
+   "item_id": "CB-08",
+   "quoted_price": 3557,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-08 RSC shipper carton / 5-ply, 450x350x300 mm 3,557",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 450x350x300 mm"
+  },
+  {
+   "item_id": "CB-09",
+   "quoted_price": 4538,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-09 RSC shipper carton / 5-ply, 500x400x350 mm 4,538",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 500x400x350 mm"
+  },
+  {
+   "item_id": "CB-10",
+   "quoted_price": 5050,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-10 RSC shipper carton / 5-ply, 550x400x400 mm 5,050",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 550x400x400 mm"
+  },
+  {
+   "item_id": "CB-11",
+   "quoted_price": 5749,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-11 RSC shipper carton / 5-ply, 600x450x400 mm 5,749",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 600x450x400 mm"
+  },
+  {
+   "item_id": "CB-12",
+   "quoted_price": 6324,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-12 RSC shipper carton / 5-ply, 650x450x450 mm 6,324",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 650x450x450 mm"
+  },
+  {
+   "item_id": "CB-13",
+   "quoted_price": 7295,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-13 RSC shipper carton / 5-ply, 700x500x450 mm 7,295",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 700x500x450 mm"
+  },
+  {
+   "item_id": "CB-14",
+   "quoted_price": 7862,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-14 RSC shipper carton / 5-ply, 750x500x500 mm 7,862",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 5-ply, 750x500x500 mm"
+  },
+  {
+   "item_id": "CB-15",
+   "quoted_price": 9171,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-15 RSC shipper carton / 7-ply, 600x400x400 mm 9,171",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 7-ply, 600x400x400 mm"
+  },
+  {
+   "item_id": "CB-16",
+   "quoted_price": 16998,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-16 RSC shipper carton / 7-ply, 800x600x500 mm 16,998",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 7-ply, 800x600x500 mm"
+  },
+  {
+   "item_id": "CB-17",
+   "quoted_price": 20442,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-17 RSC shipper carton / 7-ply, 900x600x600 mm 20,442",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "RSC shipper carton / 7-ply, 900x600x600 mm"
+  },
+  {
+   "item_id": "CB-18",
+   "quoted_price": 336,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-18 Die-cut mailer box / 3-ply E-flute, 250x180x80 mm 336",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Die-cut mailer box / 3-ply E-flute, 250x180x80 mm"
+  },
+  {
+   "item_id": "CB-19",
+   "quoted_price": 562,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-19 Die-cut mailer box / 3-ply E-flute, 320x230x100 mm 562",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Die-cut mailer box / 3-ply E-flute, 320x230x100 mm"
+  },
+  {
+   "item_id": "CB-20",
+   "quoted_price": 805,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-20 Die-cut mailer box / 3-ply E-flute, 380x280x120 mm 805",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Die-cut mailer box / 3-ply E-flute, 380x280x120 mm"
+  },
+  {
+   "item_id": "CB-21",
+   "quoted_price": 1085,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-21 Die-cut mailer box / 3-ply E-flute, 450x330x150 mm 1,085",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Die-cut mailer box / 3-ply E-flute, 450x330x150 mm"
+  },
+  {
+   "item_id": "CB-22",
+   "quoted_price": 168,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-22 Corrugated partition set (divider) / 3-ply, 380x280x100 mm 168",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated partition set (divider) / 3-ply, 380x280x100 mm"
+  },
+  {
+   "item_id": "CB-23",
+   "quoted_price": 283,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-23 Corrugated partition set (divider) / 3-ply, 500x380x120 mm 283",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated partition set (divider) / 3-ply, 500x380x120 mm"
+  },
+  {
+   "item_id": "CB-24",
+   "quoted_price": 388,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-24 Corrugated partition set (divider) / 3-ply, 600x400x150 mm 388",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated partition set (divider) / 3-ply, 600x400x150 mm"
+  },
+  {
+   "item_id": "CB-25",
+   "quoted_price": 171,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-25 Corrugated partition set (divider) / 3-ply, 400x300x90 mm 171",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated partition set (divider) / 3-ply, 400x300x90 mm"
+  },
+  {
+   "item_id": "CB-26",
+   "quoted_price": 1083,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-26 Corrugated layer pad / sheet / 3-ply, 1000x800 mm 1,083",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated layer pad / sheet / 3-ply, 1000x800 mm"
+  },
+  {
+   "item_id": "CB-27",
+   "quoted_price": 1588,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-27 Corrugated layer pad / sheet / 3-ply, 1200x1000 mm 1,588",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated layer pad / sheet / 3-ply, 1200x1000 mm"
+  },
+  {
+   "item_id": "CB-28",
+   "quoted_price": 662,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-28 Corrugated layer pad / sheet / 3-ply, 800x600 mm 662",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Corrugated layer pad / sheet / 3-ply, 800x600 mm"
+  },
+  {
+   "item_id": "CB-29",
+   "quoted_price": 8088,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-29 Pallet sleeve / top cap / 5-ply, 1200x1000x150 mm 8,088",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Pallet sleeve / top cap / 5-ply, 1200x1000x150 mm"
+  },
+  {
+   "item_id": "CB-30",
+   "quoted_price": 7806,
+   "price_basis": "per_100_pcs",
+   "currency": "INR",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "CB-30 Pallet sleeve / top cap / 5-ply, 1100x1100x150 mm 7,806",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Rates are per 100 pcs",
+   "vendor_description": "Pallet sleeve / top cap / 5-ply, 1100x1100x150 mm"
+  }
+ ],
+ "terms": {
+  "discount_condition": "A volume rebate of 4% on invoice value applies to cumulative orders above Rs 10,00,000 per year.",
+  "discount_pct": 4,
+  "freight": "extra",
+  "freight_note": "Freight extra at actuals",
+  "gst_note": "GST 18% extra",
+  "lead_time_days": 10,
+  "other_conditions": [
+   "Volume rebate of 4% on cumulative annual orders above Rs 10,00,000"
+  ],
+  "payment_terms": "Net 45 acceptable",
+  "terms_source_quote": "Kindly note: all rates are per 100 pcs. Freight extra at actuals. GST 18% extra. A volume rebate of 4% on invoice value applies to cumulative orders above Rs 10,00,000 per year. Offer valid 30 days. Q4. Lead time - 10 days. Q5. Payment - Net 45 acceptable.",
+  "validity_days": 30
+ },
+ "questionnaire": [
+  {
+   "q_id": "Q1",
+   "answer_text": "Yes. Certificate BV-IN-77412 valid to March 2027 (enclosed).",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q1. ISO 9001 - Yes. Certificate BV-IN-77412 valid to March 2027 (enclosed).",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q2",
+   "answer_text": "Yes.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q2. Food-safe - Yes.",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q3",
+   "answer_text": "6,00,000 pcs per month.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q3. Capacity - 6,00,000 pcs per month.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 600000
+  },
+  {
+   "q_id": "Q4",
+   "answer_text": "10 days.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q4. Lead time - 10 days.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 10
+  },
+  {
+   "q_id": "Q5",
+   "answer_text": "Net 45 acceptable.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q5. Payment - Net 45 acceptable.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 45
+  },
+  {
+   "q_id": "Q6",
+   "answer_text": "0.8% over last 12 months.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q6. Rejection rate - 0.8% over last 12 months.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 0.8
+  },
+  {
+   "q_id": "Q7",
+   "answer_text": "Yes, accepted.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q7. AQL 1.5 - Yes, accepted.",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q8",
+   "answer_text": "30 days.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q8. Validity - 30 days.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 30
+  },
+  {
+   "q_id": "Q9",
+   "answer_text": "ITC Foods, Pune; Parle Agro, Neemrana.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q9. References - ITC Foods, Pune; Parle Agro, Neemrana.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q10",
+   "answer_text": "None.",
+   "source_file": "Orient_Corrugators_Offer.pdf",
+   "source_quote": "Q10. Deviations - None.",
+   "confidence": 1.0,
+   "value_bool": false,
+   "value_number": null
+  }
+ ],
+ "documents": [
+  {
+   "file": "ISO9001_certificate.pdf",
+   "doc_type": "iso_certificate",
+   "certificate_no": "BV-IN-77412",
+   "holder": "Orient Corrugators Pvt Ltd",
+   "standard": "ISO 9001:2015",
+   "summary": "ISO 9001:2015 certificate issued by Bureau Veritas Certification (India)",
+   "valid_until": "2027-03-14"
+  },
+  {
+   "file": "Orient_Corrugators_Offer.pdf",
+   "doc_type": "quote",
+   "certificate_no": "",
+   "holder": "Orient Corrugators Pvt Ltd",
+   "standard": "",
+   "summary": "Commercial offer and technical response for RFQ items CB-01 to CB-30",
+   "valid_until": ""
+  }
+ ],
+ "issues": [
+  "Prices are quoted per 100 pieces (per 100 pcs) instead of per single piece as listed in RFX last PO rates.",
+  "Conditional volume rebate of 4% applies only if cumulative orders exceed Rs 10,00,000 per year."
+ ],
+ "unquoted_item_ids": [],
+ "_files": [
+  "ISO9001_certificate.pdf",
+  "Orient_Corrugators_Offer.pdf"
+ ],
+ "_model": "gemini-3.5-flash"
+}

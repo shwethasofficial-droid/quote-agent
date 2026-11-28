@@ -1,0 +1,474 @@
+{
+ "vendor_name": "Pacific Packaging Pte Ltd",
+ "lines": [
+  {
+   "item_id": "CB-01",
+   "quoted_price": 0.065,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-01 RSC 300x200x150 mm 3P 0.065",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-02",
+   "quoted_price": 0.138,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-02 RSC 400x300x250 mm 3P 0.138",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-03",
+   "quoted_price": 0.166,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-03 RSC 450x300x300 mm 3P 0.166",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-04",
+   "quoted_price": 0.197,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-04 RSC 500x350x300 mm 3P 0.197",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-05",
+   "quoted_price": 0.248,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-05 RSC 600x400x300 mm 3P 0.248",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-06",
+   "quoted_price": 0.278,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-06 RSC 600x400x400 mm 3P 0.278",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-07",
+   "quoted_price": 0.28,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-07 RSC 400x300x250 mm 5P 0.280",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-08",
+   "quoted_price": 0.388,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-08 RSC 450x350x300 mm 5P 0.388",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-09",
+   "quoted_price": 0.488,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-09 RSC 500x400x350 mm 5P 0.488",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-10",
+   "quoted_price": 0.562,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-10 RSC 550x400x400 mm 5P 0.562",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-11",
+   "quoted_price": 0.647,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-11 RSC 600x450x400 mm 5P 0.647",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-12",
+   "quoted_price": 0.721,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-12 RSC 650x450x450 mm 5P 0.721",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-13",
+   "quoted_price": 0.857,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-13 RSC 700x500x450 mm 5P 0.857",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-14",
+   "quoted_price": 0.908,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-14 RSC 750x500x500 mm 5P 0.908",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-15",
+   "quoted_price": 1.015,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-15 RSC 600x400x400 mm 7P 1.015",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-16",
+   "quoted_price": 1.97,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-16 RSC 800x600x500 mm 7P 1.970",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-17",
+   "quoted_price": 2.189,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-17 RSC 900x600x600 mm 7P 2.189",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-18",
+   "quoted_price": 0.037,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-18 Die 250x180x80 mm 3P 0.037",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-19",
+   "quoted_price": 0.063,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-19 Die 320x230x100 mm 3P 0.063",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-20",
+   "quoted_price": 0.09,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-20 Die 380x280x120 mm 3P 0.090",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-21",
+   "quoted_price": 0.124,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-21 Die 450x330x150 mm 3P 0.124",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-22",
+   "quoted_price": 0.019,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-22 Part 380x280x100 mm 3P 0.019",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-23",
+   "quoted_price": 0.031,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-23 Part 500x380x120 mm 3P 0.031",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-24",
+   "quoted_price": 0.045,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-24 Part 600x400x150 mm 3P 0.045",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-25",
+   "quoted_price": 0.018,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-25 Part 400x300x90 mm 3P 0.018",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-26",
+   "quoted_price": 0.126,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-26 Sheet 1000x800 mm 3P 0.126",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-27",
+   "quoted_price": 0.188,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-27 Sheet 1200x1000 mm 3P 0.188",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-28",
+   "quoted_price": 0.074,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-28 Sheet 800x600 mm 3P 0.074",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-29",
+   "quoted_price": 0.885,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-29 Sleeve 1200x1000x150 mm 5P 0.885",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  },
+  {
+   "item_id": "CB-30",
+   "quoted_price": 0.865,
+   "price_basis": "per_piece",
+   "currency": "USD",
+   "source_file": "IMG_4417.jpg",
+   "source_quote": "CB-30 Sleeve 1100x1100x150 mm 5P 0.865",
+   "match_confidence": 1.0,
+   "read_confidence": 0.95,
+   "note": "CIF Mumbai, duty extra"
+  }
+ ],
+ "terms": {
+  "discount_condition": "",
+  "discount_pct": null,
+  "freight": "cif_duty_extra",
+  "freight_note": "CIF Mumbai, customs duty and IGST extra",
+  "gst_note": "IGST extra",
+  "lead_time_days": 35,
+  "other_conditions": [
+   "Payment terms: 30% advance, balance against B/L copy"
+  ],
+  "payment_terms": "30% advance, balance against B/L copy",
+  "terms_source_quote": "Rates are USD per piece, CIF Mumbai, duty extra... Lead time 35 days by sea. Payment: 30% advance, balance against B/L copy. Valid 30 days.",
+  "validity_days": 30
+ },
+ "questionnaire": [
+  {
+   "q_id": "Q1",
+   "answer_text": "Yes, ISO 9001 certified (certificate attached).",
+   "source_file": "cover_email.txt",
+   "source_quote": "ISO 9001 yes (attached).",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q2",
+   "answer_text": "Yes, food safe compliant.",
+   "source_file": "cover_email.txt",
+   "source_quote": "Food safe yes.",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q3",
+   "answer_text": "10 lakh pcs/month (1,000,000 pcs/month).",
+   "source_file": "cover_email.txt",
+   "source_quote": "Capacity 10 lakh pcs/month.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 1000000
+  },
+  {
+   "q_id": "Q4",
+   "answer_text": "35 days by sea.",
+   "source_file": "cover_email.txt",
+   "source_quote": "Lead time 35 days by sea.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 35
+  },
+  {
+   "q_id": "Q5",
+   "answer_text": "30% advance, balance against B/L copy.",
+   "source_file": "cover_email.txt",
+   "source_quote": "Payment: 30% advance, balance against B/L copy.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q6",
+   "answer_text": "0.5%",
+   "source_file": "cover_email.txt",
+   "source_quote": "Rejection rate 0.5%.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 0.5
+  },
+  {
+   "q_id": "Q7",
+   "answer_text": "Accepted (AQL 1.5 fine).",
+   "source_file": "cover_email.txt",
+   "source_quote": "AQL 1.5 fine.",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q8",
+   "answer_text": "30 days.",
+   "source_file": "cover_email.txt",
+   "source_quote": "Valid 30 days.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 30
+  },
+  {
+   "q_id": "Q9",
+   "answer_text": "Available on request.",
+   "source_file": "cover_email.txt",
+   "source_quote": "References on request.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q10",
+   "answer_text": "Payment terms as stated (30% advance, balance against B/L copy).",
+   "source_file": "cover_email.txt",
+   "source_quote": "Deviation: payment terms as stated.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  }
+ ],
+ "documents": [
+  {
+   "file": "IMG_4417.jpg",
+   "doc_type": "quote",
+   "summary": "Export Rate Card Q4-2026 listing unit prices in USD CIF Mumbai"
+  },
+  {
+   "file": "ISO9001_certificate.pdf",
+   "doc_type": "iso_certificate",
+   "certificate_no": "SG-QMS-20931",
+   "holder": "Pacific Packaging Pte Ltd",
+   "standard": "ISO 9001:2015",
+   "summary": "ISO 9001 certification issued by Bureau Veritas Certification (India)",
+   "valid_until": "2028-01-09"
+  },
+  {
+   "file": "cover_email.txt",
+   "doc_type": "cover_email",
+   "summary": "Cover email from Wei Lin Tan answering questionnaire and stating commercial conditions"
+  }
+ ],
+ "issues": [
+  "Prices quoted in USD CIF Mumbai whereas RFx historical PO rates are in INR.",
+  "Customs duty and IGST are extra and not included in quoted rates.",
+  "Commercial term deviation: Vendor requires 30% advance, balance against B/L copy."
+ ],
+ "unquoted_item_ids": [],
+ "_files": [
+  "IMG_4417.jpg",
+  "ISO9001_certificate.pdf",
+  "cover_email.txt"
+ ],
+ "_model": "gemini-3.5-flash"
+}

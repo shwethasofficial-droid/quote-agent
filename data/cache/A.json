@@ -1,0 +1,505 @@
+{
+ "vendor_name": "Shree Packwell Industries",
+ "lines": [
+  {
+   "item_id": "CB-01",
+   "quoted_price": 6.14,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F8",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3 Ply RSC Carton 300x200x150"
+  },
+  {
+   "item_id": "CB-02",
+   "quoted_price": 13.16,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F9",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3 Ply RSC Carton 400x300x250"
+  },
+  {
+   "item_id": "CB-03",
+   "quoted_price": 15.69,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F10",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3 Ply RSC Carton 450x300x300"
+  },
+  {
+   "item_id": "CB-04",
+   "quoted_price": 18.58,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F11",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3 Ply RSC Carton 500x350x300"
+  },
+  {
+   "item_id": "CB-05",
+   "quoted_price": 23.46,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F12",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3 Ply RSC Carton 600x400x300"
+  },
+  {
+   "item_id": "CB-06",
+   "quoted_price": 26.88,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F13",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3 Ply RSC Carton 600x400x400"
+  },
+  {
+   "item_id": "CB-07",
+   "quoted_price": 26.29,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F14",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 400x300x250"
+  },
+  {
+   "item_id": "CB-08",
+   "quoted_price": 36.02,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F15",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 450x350x300"
+  },
+  {
+   "item_id": "CB-09",
+   "quoted_price": 46.83,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F16",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 500x400x350"
+  },
+  {
+   "item_id": "CB-10",
+   "quoted_price": 53.19,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F17",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 550x400x400"
+  },
+  {
+   "item_id": "CB-11",
+   "quoted_price": 59.25,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F18",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 600x450x400"
+  },
+  {
+   "item_id": "CB-12",
+   "quoted_price": 66.57,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F19",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 650x450x450"
+  },
+  {
+   "item_id": "CB-13",
+   "quoted_price": 75.31,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F20",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 700x500x450"
+  },
+  {
+   "item_id": "CB-14",
+   "quoted_price": 86.72,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F21",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5 Ply RSC Carton 750x500x500"
+  },
+  {
+   "item_id": "CB-15",
+   "quoted_price": 95.55,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F22",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "7 Ply RSC Carton 600x400x400"
+  },
+  {
+   "item_id": "CB-16",
+   "quoted_price": 173.49,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F23",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "7 Ply RSC Carton 800x600x500"
+  },
+  {
+   "item_id": "CB-17",
+   "quoted_price": 216.04,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F24",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "7 Ply RSC Carton 900x600x600"
+  },
+  {
+   "item_id": "CB-18",
+   "quoted_price": 3.66,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F25",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "tooling cost extra, Rs 18,000 one-time",
+   "vendor_description": "Die-cut mailer box E-flute, 250x180x80 mm"
+  },
+  {
+   "item_id": "CB-19",
+   "quoted_price": 5.77,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F26",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "tooling cost extra, Rs 18,000 one-time",
+   "vendor_description": "Die-cut mailer box E-flute, 320x230x100 mm"
+  },
+  {
+   "item_id": "CB-20",
+   "quoted_price": 8.3,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F27",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "tooling cost extra, Rs 18,000 one-time",
+   "vendor_description": "Die-cut mailer box E-flute, 380x280x120 mm"
+  },
+  {
+   "item_id": "CB-21",
+   "quoted_price": 11.49,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F28",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "tooling cost extra, Rs 18,000 one-time",
+   "vendor_description": "Die-cut mailer box E-flute, 450x330x150 mm"
+  },
+  {
+   "item_id": "CB-22",
+   "quoted_price": 1.74,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F29",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated partition set (divider), 380x280x100 mm"
+  },
+  {
+   "item_id": "CB-23",
+   "quoted_price": 2.89,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F30",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated partition set (divider), 500x380x120 mm"
+  },
+  {
+   "item_id": "CB-24",
+   "quoted_price": 3.94,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F31",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated partition set (divider), 600x400x150 mm"
+  },
+  {
+   "item_id": "CB-25",
+   "quoted_price": 1.69,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F32",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated partition set (divider), 400x300x90 mm"
+  },
+  {
+   "item_id": "CB-26",
+   "quoted_price": 11.22,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F33",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated layer pad / sheet, 1000x800 mm"
+  },
+  {
+   "item_id": "CB-27",
+   "quoted_price": 16.57,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F34",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated layer pad / sheet, 1200x1000 mm"
+  },
+  {
+   "item_id": "CB-28",
+   "quoted_price": 6.85,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F35",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "Corrugated layer pad / sheet, 800x600 mm"
+  },
+  {
+   "item_id": "CB-29",
+   "quoted_price": 82.73,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F36",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "MOQ 2000 pcs",
+   "vendor_description": "Pallet sleeve / top cap, 1200x1000x150 mm"
+  },
+  {
+   "item_id": "CB-30",
+   "quoted_price": 85.06,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Quote Rev2!F37",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "MOQ 2000 pcs",
+   "vendor_description": "Pallet sleeve / top cap, 1100x1100x150 mm"
+  }
+ ],
+ "terms": {
+  "discount_condition": "payment received within 15 days of invoice",
+  "discount_pct": 3.0,
+  "freight": "extra",
+  "freight_note": "Freight extra at actuals (we can arrange)",
+  "gst_note": "GST @18% extra",
+  "lead_time_days": 14,
+  "other_conditions": [
+   "Rates are per piece, ex-works Chakan.",
+   "Die-cut mailer boxes have one-time tooling cost of Rs 18,000",
+   "MOQ of 2000 pcs for Pallet sleeves (CB-29, CB-30)"
+  ],
+  "payment_terms": "Net 30 preferred",
+  "terms_source_quote": "Terms!B2:B6, Technical!C5, Technical!C6",
+  "validity_days": 45
+ },
+ "questionnaire": [
+  {
+   "q_id": "Q1",
+   "answer_text": "Yes - cert no. QMS/2291/IN, copy attached",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C2",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q2",
+   "answer_text": "Yes, FSSAI compliant adhesives",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C3",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q3",
+   "answer_text": "4,00,000 pcs / month",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C4",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 400000
+  },
+  {
+   "q_id": "Q4",
+   "answer_text": "14 days",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C5",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 14
+  },
+  {
+   "q_id": "Q5",
+   "answer_text": "Net 30 preferred",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C6",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q6",
+   "answer_text": "1.2%",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C7",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 1.2
+  },
+  {
+   "q_id": "Q7",
+   "answer_text": "Accepted",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C8",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q8",
+   "answer_text": "45 days",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C9",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 45
+  },
+  {
+   "q_id": "Q9",
+   "answer_text": "Britannia (Pune), Haldiram (Nagpur)",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C10",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q10",
+   "answer_text": "Payment Net 30 instead of Net 45",
+   "source_file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "source_quote": "Technical!C11",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  }
+ ],
+ "documents": [
+  {
+   "file": "ISO9001_certificate.pdf",
+   "doc_type": "iso_certificate",
+   "certificate_no": "QMS/2291/IN",
+   "holder": "Shree Packwell Industries",
+   "standard": "ISO 9001:2015",
+   "summary": "ISO 9001:2015 certificate for manufacture of corrugated boxes and packaging",
+   "valid_until": "2025-06-30"
+  },
+  {
+   "file": "Shree_Packwell_Quote_Rev2.xlsx",
+   "doc_type": "quote",
+   "certificate_no": "",
+   "holder": "Shree Packwell Industries",
+   "standard": "",
+   "summary": "Commercial and technical quotation workbook including itemized pricing, terms, and Q&A",
+   "valid_until": ""
+  }
+ ],
+ "issues": [
+  "Attached ISO 9001 certificate (QMS/2291/IN) expired on 30 June 2025 relative to RFx due date 2026-11-11.",
+  "One-time tooling cost of Rs 18,000 applies to die-cut mailer box items (CB-18, CB-19, CB-20, CB-21).",
+  "MOQ of 2000 pcs specified for pallet sleeves (CB-29, CB-30).",
+  "Commercial terms deviation: Vendor requested Net 30 payment terms instead of standard Net 45."
+ ],
+ "unquoted_item_ids": [],
+ "_files": [
+  "ISO9001_certificate.pdf",
+  "Shree_Packwell_Quote_Rev2.xlsx"
+ ],
+ "_model": "gemini-3.5-flash"
+}

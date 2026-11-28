@@ -1,0 +1,498 @@
+{
+ "vendor_name": "Metro Cartons Pvt Ltd",
+ "lines": [
+  {
+   "item_id": "CB-01",
+   "quoted_price": 6.19,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-01 (3-ply, 300x200x150 mm) at Rs. 6.19",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 300x200x150 mm"
+  },
+  {
+   "item_id": "CB-02",
+   "quoted_price": 13.41,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-02 (3-ply, 400x300x250 mm) at Rs. 13.41",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 400x300x250 mm"
+  },
+  {
+   "item_id": "CB-03",
+   "quoted_price": 16.28,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-03 (3-ply, 450x300x300 mm) at Rs. 16.28",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 450x300x300 mm"
+  },
+  {
+   "item_id": "CB-04",
+   "quoted_price": 19.62,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-04 (3-ply, 500x350x300 mm) at Rs. 19.62",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 500x350x300 mm"
+  },
+  {
+   "item_id": "CB-05",
+   "quoted_price": 23.62,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-05 (3-ply, 600x400x300 mm) at Rs. 23.62",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 600x400x300 mm"
+  },
+  {
+   "item_id": "CB-06",
+   "quoted_price": 27.16,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-06 (3-ply, 600x400x400 mm) at Rs. 27.16",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 600x400x400 mm"
+  },
+  {
+   "item_id": "CB-07",
+   "quoted_price": 27.04,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-07 (5-ply, 400x300x250 mm) at Rs. 27.04",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 400x300x250 mm"
+  },
+  {
+   "item_id": "CB-08",
+   "quoted_price": 36.11,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-08 (5-ply, 450x350x300 mm) at Rs. 36.11",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 450x350x300 mm"
+  },
+  {
+   "item_id": "CB-09",
+   "quoted_price": 49.03,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-09 (5-ply, 500x400x350 mm) at Rs. 49.03",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 500x400x350 mm"
+  },
+  {
+   "item_id": "CB-10",
+   "quoted_price": 52.73,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-10 (5-ply, 550x400x400 mm) at Rs. 52.73",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 550x400x400 mm"
+  },
+  {
+   "item_id": "CB-11",
+   "quoted_price": 63.38,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-11 (5-ply, 600x450x400 mm) at Rs. 63.38",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 600x450x400 mm"
+  },
+  {
+   "item_id": "CB-12",
+   "quoted_price": 69.6,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-12 (5-ply, 650x450x450 mm) at Rs. 69.6",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 650x450x450 mm"
+  },
+  {
+   "item_id": "CB-13",
+   "quoted_price": 78.51,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-13 (5-ply, 700x500x450 mm) at Rs. 78.51",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 700x500x450 mm"
+  },
+  {
+   "item_id": "CB-14",
+   "quoted_price": 89.28,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-14 (5-ply, 750x500x500 mm) at Rs. 89.28",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 750x500x500 mm"
+  },
+  {
+   "item_id": "CB-15",
+   "quoted_price": 95.06,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-15 (7-ply, 600x400x400 mm) at Rs. 95.06",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "7-ply, 600x400x400 mm"
+  },
+  {
+   "item_id": "CB-16",
+   "quoted_price": 187.38,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-16 (7-ply, 800x600x500 mm) at Rs. 187.38",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "7-ply, 800x600x500 mm"
+  },
+  {
+   "item_id": "CB-17",
+   "quoted_price": 210.49,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-17 (7-ply, 900x600x600 mm) at Rs. 210.49",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "7-ply, 900x600x600 mm"
+  },
+  {
+   "item_id": "CB-18",
+   "quoted_price": null,
+   "price_basis": "unclear",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "We are not quoting CB-18, CB-19, CB-20 (die-cut mailers) at this stage because we need your tooling drawings first.",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Not quoted; tooling drawings required",
+   "vendor_description": "die-cut mailers"
+  },
+  {
+   "item_id": "CB-19",
+   "quoted_price": null,
+   "price_basis": "unclear",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "We are not quoting CB-18, CB-19, CB-20 (die-cut mailers) at this stage because we need your tooling drawings first.",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Not quoted; tooling drawings required",
+   "vendor_description": "die-cut mailers"
+  },
+  {
+   "item_id": "CB-20",
+   "quoted_price": null,
+   "price_basis": "unclear",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "We are not quoting CB-18, CB-19, CB-20 (die-cut mailers) at this stage because we need your tooling drawings first.",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "Not quoted; tooling drawings required",
+   "vendor_description": "die-cut mailers"
+  },
+  {
+   "item_id": "CB-21",
+   "quoted_price": 12.59,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-21 (3-ply E-flute, 450x330x150 mm) at Rs. 12.59",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply E-flute, 450x330x150 mm"
+  },
+  {
+   "item_id": "CB-22",
+   "quoted_price": 1.9,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-22 (3-ply, 380x280x100 mm) at Rs. 1.9",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 380x280x100 mm"
+  },
+  {
+   "item_id": "CB-23",
+   "quoted_price": 2.94,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-23 (3-ply, 500x380x120 mm) at Rs. 2.94",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 500x380x120 mm"
+  },
+  {
+   "item_id": "CB-24",
+   "quoted_price": 4.32,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-24 (3-ply, 600x400x150 mm) at Rs. 4.32",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 600x400x150 mm"
+  },
+  {
+   "item_id": "CB-25",
+   "quoted_price": 1.75,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-25 (3-ply, 400x300x90 mm) at Rs. 1.75",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 400x300x90 mm"
+  },
+  {
+   "item_id": "CB-26",
+   "quoted_price": 11.74,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-26 (3-ply, 1000x800 mm) at Rs. 11.74",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 1000x800 mm"
+  },
+  {
+   "item_id": "CB-27",
+   "quoted_price": 18.18,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-27 (3-ply, 1200x1000 mm) at Rs. 18.18",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 1200x1000 mm"
+  },
+  {
+   "item_id": "CB-28",
+   "quoted_price": 7.18,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-28 (3-ply, 800x600 mm) at Rs. 7.18",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "3-ply, 800x600 mm"
+  },
+  {
+   "item_id": "CB-29",
+   "quoted_price": 83.57,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-29 (5-ply, 1200x1000x150 mm) at Rs. 83.57",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 1200x1000x150 mm"
+  },
+  {
+   "item_id": "CB-30",
+   "quoted_price": 88.92,
+   "price_basis": "per_piece",
+   "currency": "INR",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "CB-30 (5-ply, 1100x1100x150 mm) at Rs. 88.92",
+   "match_confidence": 1.0,
+   "read_confidence": 1.0,
+   "note": "",
+   "vendor_description": "5-ply, 1100x1100x150 mm"
+  }
+ ],
+ "terms": {
+  "discount_condition": "",
+  "discount_pct": null,
+  "freight": "included",
+  "freight_note": "prices are delivered to Pune plant, no separate freight charged",
+  "gst_note": "18% extra",
+  "lead_time_days": 7,
+  "other_conditions": [
+   "Prefers AQL 2.5 inspection over 1.5",
+   "Requires tooling drawings before quoting CB-18, CB-19, CB-20"
+  ],
+  "payment_terms": "Net 45",
+  "terms_source_quote": "delivered to your Pune plant, so no separate freight will be charged, and GST at 18% will be extra... lead time of 7 days. We can accept Net 45... Our offer is valid for 30 days.",
+  "validity_days": 30
+ },
+ "questionnaire": [
+  {
+   "q_id": "Q1",
+   "answer_text": "we hold ISO 9001 certification.",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "we hold ISO 9001 certification.",
+   "confidence": 0.9,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q2",
+   "answer_text": "Our FSSAI-compliant board is used for all food-contact orders.",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "Our FSSAI-compliant board is used for all food-contact orders.",
+   "confidence": 1.0,
+   "value_bool": true,
+   "value_number": null
+  },
+  {
+   "q_id": "Q3",
+   "answer_text": "2,50,000 boxes a month",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "produce 2,50,000 boxes a month",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 250000
+  },
+  {
+   "q_id": "Q4",
+   "answer_text": "7 days",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "standard lead time of 7 days",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 7
+  },
+  {
+   "q_id": "Q5",
+   "answer_text": "Net 45",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "We can accept Net 45.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q6",
+   "answer_text": "3.5%",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "Our customer rejection rate over the last year was 3.5%.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 3.5
+  },
+  {
+   "q_id": "Q7",
+   "answer_text": "For inspection we would prefer AQL 2.5 and not 1.5.",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "For inspection we would prefer AQL 2.5 and not 1.5.",
+   "confidence": 1.0,
+   "value_bool": false,
+   "value_number": null
+  },
+  {
+   "q_id": "Q8",
+   "answer_text": "30 days",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "Our offer is valid for 30 days.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": 30
+  },
+  {
+   "q_id": "Q9",
+   "answer_text": "References are available on request.",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "References are available on request.",
+   "confidence": 0.8,
+   "value_bool": null,
+   "value_number": null
+  },
+  {
+   "q_id": "Q10",
+   "answer_text": "Not quoted CB-18, CB-19, CB-20 pending tooling drawings; preferred AQL 2.5 over 1.5.",
+   "source_file": "Metro_Cartons_Offer.docx",
+   "source_quote": "We are not quoting CB-18, CB-19, CB-20 (die-cut mailers) at this stage because we need your tooling drawings first... For inspection we would prefer AQL 2.5 and not 1.5.",
+   "confidence": 1.0,
+   "value_bool": null,
+   "value_number": null
+  }
+ ],
+ "documents": [
+  {
+   "file": "Metro_Cartons_Offer.docx",
+   "doc_type": "quote",
+   "certificate_no": "",
+   "holder": "Metro Cartons Pvt Ltd",
+   "standard": "",
+   "summary": "Vendor offer document containing commercial quotes, response to technical questions, and terms.",
+   "valid_until": ""
+  }
+ ],
+ "issues": [
+  "Missing quotes for items CB-18, CB-19, and CB-20 (requires tooling drawings).",
+  "Customer rejection rate (3.5%) fails RFx qualification gate (must be 2% or less).",
+  "Vendor rejects RFx requirement for batch inspection at AQL 1.5, requesting AQL 2.5 instead.",
+  "ISO 9001 certificate was claimed in text but no certificate file was attached to verify validity/details."
+ ],
+ "unquoted_item_ids": [
+  "CB-18",
+  "CB-19",
+  "CB-20"
+ ],
+ "_files": [
+  "Metro_Cartons_Offer.docx"
+ ],
+ "_model": "gemini-3.5-flash"
+}
